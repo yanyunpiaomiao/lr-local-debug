@@ -1,0 +1,8 @@
+# 示例服务名需替换成 Feign 实际调用的服务名。保存后约 1 秒生效。
+# 关闭定向时设置 enabled 为 false。目标地址不可达时不会自动改用注册中心。
+local:
+  debug:
+    enabled: true
+    services:
+      lr-purchase: "127.0.0.1:9095"
+      lr-product: "127.0.0.1:9093"

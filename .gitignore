@@ -1,0 +1,10 @@
+/target/
+/dist/
+/.idea/
+*.iml
+*.log
+*.class
+/.vscode/
+/lr-local-debug.yml
+/lr-local-debug.jar
+/*.zip

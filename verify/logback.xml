@@ -1,0 +1,5 @@
+<configuration>
+  <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender"><encoder><pattern>%msg%n</pattern></encoder></appender>
+  <logger name="local.lr.debug" level="INFO"/>
+  <root level="ERROR"><appender-ref ref="CONSOLE"/></root>
+</configuration>
