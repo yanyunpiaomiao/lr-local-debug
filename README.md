@@ -1,6 +1,6 @@
 # LR Local Debug
 
-简体中文 · [English](README.en.md)
+简体中文 · [English](README.en.md) · [下载 1.0.2 使用包](https://github.com/yanyunpiaomiao/lr-local-debug/releases/download/v1.0.2/lr-local-debug-1.0.2.zip) · [MIT](LICENSE)
 
 让 Spring Cloud 调用方把选中的服务请求发往本机或同事的开发机，其他服务继续使用原有的负载均衡策略。只需在调用方加载 Java Agent，无需改业务代码或共享注册中心配置。
 

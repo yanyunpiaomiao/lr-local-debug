@@ -1,6 +1,6 @@
 # LR Local Debug
 
-[简体中文](README.md) · English
+[简体中文](README.md) · English · [Download v1.0.2 ZIP](https://github.com/yanyunpiaomiao/lr-local-debug/releases/download/v1.0.2/lr-local-debug-1.0.2.zip) · [MIT](LICENSE)
 
 Route selected Spring Cloud calls to your laptop or a teammate’s machine. Other services keep their usual load balancing. Add the Java agent to the calling JVM without changing application code or the shared service registry.
 
